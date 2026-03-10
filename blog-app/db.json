@@ -1,0 +1,64 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "10 Proven Strategies to Grow Your Blog Traffic",
+      "description": "Want more readers? These battle-tested strategies have helped thousands of bloggers double their traffic in under 90 days. From SEO fundamentals to social amplification, we cover everything you need.",
+      "date": "2026-03-10",
+      "category": "Growth",
+      "author": "admin",
+      "likes": 142,
+      "image": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=800&q=80"
+    },
+    {
+      "id": "2",
+      "title": "How to Write Blog Posts That Actually Convert",
+      "description": "Most blog posts get ignored. Learn the exact framework top bloggers use to craft posts that engage readers, build trust, and convert visitors into loyal subscribers.",
+      "date": "2026-03-08",
+      "category": "Writing",
+      "author": "admin",
+      "likes": 98,
+      "image": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=800&q=80"
+    },
+    {
+      "id": "3",
+      "title": "The Ultimate Guide to Blog Monetization in 2026",
+      "description": "From affiliate marketing to digital products and sponsored content — discover the most effective ways bloggers are earning a full-time income online this year.",
+      "date": "2026-03-05",
+      "category": "Monetization",
+      "author": "admin",
+      "likes": 211,
+      "image": "https://images.unsplash.com/photo-1553729459-efe14ef6055d?w=800&q=80"
+    },
+    {
+      "id": "4",
+      "title": "SEO for Bloggers: Everything You Need to Know",
+      "description": "Search engine optimization doesn't have to be complicated. This beginner-friendly guide breaks down keyword research, on-page SEO, and link building in plain English.",
+      "date": "2026-03-01",
+      "category": "SEO",
+      "author": "admin",
+      "likes": 175,
+      "image": "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?w=800&q=80"
+    },
+    {
+      "id": "5",
+      "title": "Building an Email List from Zero to 10,000",
+      "description": "Email is still the highest-ROI channel for bloggers. Here's the exact playbook used to build a 10,000-subscriber list in 8 months using free tools and smart lead magnets.",
+      "date": "2026-02-28",
+      "category": "Growth",
+      "author": "admin",
+      "likes": 89,
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&q=80"
+    },
+    {
+      "id": "6",
+      "title": "The Best Blogging Tools for 2026",
+      "description": "From writing and editing to analytics and scheduling — these are the must-have tools every serious blogger should be using to save time and create better content.",
+      "date": "2026-02-22",
+      "category": "Tools",
+      "author": "admin",
+      "likes": 64,
+      "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=800&q=80"
+    }
+  ]
+}
